@@ -6,7 +6,7 @@
     },
     "SHOP002": {
         "businessName": "Apex Cafe",
-        "active": false,
+        "active": true,
         "validUntil": "2026-11-30"
     }
 }
