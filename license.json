@@ -1,7 +1,7 @@
 {
     "SHOP001": {
         "businessName": "Sample Local Business",
-        "active": true,
+        "active": false,
         "validUntil": "2027-12-31"
     },
     "SHOP002": {
